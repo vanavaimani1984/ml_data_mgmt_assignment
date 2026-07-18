@@ -1,0 +1,5 @@
+outs:
+- md5: f03993bd101f0768f5f3283e1c5bbe62
+  size: 102090985
+  hash: md5
+  path: item_property.csv

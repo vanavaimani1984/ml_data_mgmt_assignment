@@ -1,0 +1,5 @@
+outs:
+- md5: f3f0ba93b5dc822bda33e84ffc4c3442
+  size: 17800
+  hash: md5
+  path: category_tree.csv
